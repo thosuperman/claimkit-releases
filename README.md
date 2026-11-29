@@ -10,7 +10,7 @@ This repository is where HayAIX publishes ClaimKit: downloads, documentation, th
 
 ## Download
 
-From the [latest release](https://github.com/thosuperman/claimkit-releases/releases/latest):
+From the [latest release](https://github.com/thosuperman/claimkit-releases/releases):
 
 | File | What it is |
 |---|---|
