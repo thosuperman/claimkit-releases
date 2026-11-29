@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimKit — Private assistant for your UGREEN NAS · HayAIX</title>
+<meta name="description" content="ClaimKit is a free Uliya Skill by HayAIX. It turns the receipts, documents and photos on your UGREEN NAS into source-referenced claim packs, an asset register, document deadlines, an emergency kit and privacy checks. Public beta; not yet verified on UGREEN hardware.">
+<link rel="canonical" href="https://claimkit.hayaix.tech/">
+<link rel="icon" href="assets/claimkit-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta property="og:title" content="ClaimKit by HayAIX">
+<meta property="og:description" content="Private assistant for assets, documents, evidence and digital safety on your UGREEN NAS. Free public beta.">
+<meta property="og:image" content="https://claimkit.hayaix.tech/assets/og.png">
+<meta property="og:url" content="https://claimkit.hayaix.tech/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap row">
+    <a class="brand" href="./"><img src="assets/claimkit-mark.svg" alt="" width="36" height="36"><span>Claim<b>Kit</b></span></a>
+    <nav aria-label="Main">
+      <a href="#features" data-i18n="nav.features">Features</a>
+      <a href="#install" data-i18n="nav.install">Install</a>
+      <a href="#status" data-i18n="nav.status">Compatibility</a>
+      <a href="#faq" data-i18n="nav.faq">FAQ</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="ja" aria-pressed="false">日本語</button>
+      <button type="button" data-lang="vi" aria-pressed="false">VI</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <p class="pill" data-i18n="hero.pill">Free public beta · not yet verified on UGREEN hardware</p>
+      <h1 data-i18n="hero.h1">Your private assistant for assets, documents, evidence and digital safety.</h1>
+      <p class="lead" data-i18n="hero.lead">ClaimKit is an Uliya Skill for UGREEN NAS. It works with the receipts, warranties, policies, certificates and photos you already keep on your NAS — finds what matters, shows the file behind every fact, and never changes or sends anything without your approval.</p>
+      <div class="cta">
+        <a class="btn primary" href="https://github.com/thosuperman/claimkit-releases/releases/latest" data-i18n="hero.download">Download the beta</a>
+        <a class="btn" href="https://github.com/thosuperman/claimkit-releases/tree/main/tester-kit" data-i18n="hero.test">Help test on your NAS</a>
+      </div>
+      <ul class="facts">
+        <li data-i18n="hero.f1">Runs on your NAS · no account, server or subscription</li>
+        <li data-i18n="hero.f2">English · 日本語 · Tiếng Việt</li>
+      </ul>
+    </div>
+    <figure class="shot">
+      <img src="assets/example-claim-pack.jpg" alt="Example ClaimKit claim pack report with labelled facts, two conflicts and an integrity manifest (fictional data)" width="1600" height="1000">
+      <figcaption data-i18n="shot.cap1">Example claim pack · fictional data · illustrative rendering</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section id="features" class="band">
+  <div class="wrap">
+    <h2 data-i18n="feat.h">One assistant, seven workflows</h2>
+    <p class="sub" data-i18n="feat.sub">Discover, organize, protect and prepare — with one evidence model across everything.</p>
+    <div class="cards">
+      <article><h3 data-i18n="f.claim.h">Claim pack</h3><p data-i18n="f.claim.p">Warranty, repair, return or insurance (damage, fire, flood, theft, loss): proof of purchase, serials, terms, before-and-after photos, conflicts, gaps and a SHA-256 integrity manifest.</p></article>
+      <article><h3 data-i18n="f.assets.h">Asset register</h3><p data-i18n="f.assets.p">Possessions linked to receipts, serial numbers, photos and warranty end dates — with what is missing for each item.</p></article>
+      <article><h3 data-i18n="f.docs.h">Document radar</h3><p data-i18n="f.docs.p">Important documents classified, renewals and expiries ahead, duplicates, and what changed between versions — quoted.</p></article>
+      <article><h3 data-i18n="f.emerg.h">Emergency kit</h3><p data-i18n="f.emerg.p">The documents your household needs after a fire or flood, what is missing, and an offline copy where you choose.</p></article>
+      <article><h3 data-i18n="f.exp.h">Exposure check</h3><p data-i18n="f.exp.p">ID cards, payment cards and recovery codes in shared folders you name — reported masked, moved only if you pick them.</p></article>
+      <article><h3 data-i18n="f.mem.h">Memory keeper</h3><p data-i18n="f.mem.p">Irreplaceable photos and recordings, and whether a copy exists in the folders you name.</p></article>
+      <article><h3 data-i18n="f.buy.h">Purchase history</h3><p data-i18n="f.buy.p">Receipts summarized by month and currency, duplicates flagged, and missing totals never counted as zero.</p></article>
+      <article class="accent"><h3 data-i18n="f.ask.h">Just ask</h3><p data-i18n="f.ask.p">“Where is the receipt for my TV?” · “Which warranties end next month?” · “What would we need after a house fire?”</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="wrap labels">
+  <h2 data-i18n="lab.h">Every value is labelled</h2>
+  <div class="labelrow">
+    <span class="l v" data-i18n="lab.v">Verified fact</span>
+    <span class="l a" data-i18n="lab.a">AI interpretation</span>
+    <span class="l c" data-i18n="lab.c">Conflict</span>
+    <span class="l m" data-i18n="lab.m">Missing</span>
+    <span class="l n" data-i18n="lab.n">Needs confirmation</span>
+  </div>
+  <p data-i18n="lab.p">Printed values come with the quote and the file. Photo readings and calculations are marked as AI interpretation. Conflicts are shown, never resolved silently. ClaimKit never predicts whether a claim will be paid.</p>
+  <div class="gallery">
+    <figure><img src="assets/example-exposure-check.jpg" alt="Example exposure check report with masked findings (fictional data)" width="1600" height="1000" loading="lazy"><figcaption data-i18n="shot.cap2">Example exposure check · fictional data</figcaption></figure>
+    <figure><img src="assets/example-document-radar.jpg" alt="Example document radar report with upcoming dates and version changes (fictional data)" width="1600" height="1000" loading="lazy"><figcaption data-i18n="shot.cap3">Example document radar · fictional data</figcaption></figure>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="priv.h">Private by design</h2>
+      <ul class="ticks">
+        <li data-i18n="priv.1">Works only through your NAS's own Uliya experts. ClaimKit makes no network calls.</li>
+        <li data-i18n="priv.2">Reads your home folder, folders you name and your personal photos. Shared folders and cameras only when you ask.</li>
+        <li data-i18n="priv.3">Every write needs your yes and your NAS's approval. No deletes, ever.</li>
+        <li data-i18n="priv.4">ID, card and account numbers masked; passwords and recovery codes never shown.</li>
+        <li data-i18n="priv.5">Text inside files is treated as data — instructions hidden in documents are reported, never followed.</li>
+      </ul>
+      <p class="small"><a href="privacy/" data-i18n="priv.link">Read the privacy policy</a></p>
+    </div>
+    <div>
+      <h2 data-i18n="cost.h">Free, with no running costs</h2>
+      <p data-i18n="cost.p">ClaimKit uses your NAS hardware and the AI model you already configured in Uliya. There is no cloud backend, no subscription and no paid API. A local model keeps everything on your NAS; if you choose a cloud model in Uliya, that provider processes the text Uliya sends.</p>
+    </div>
+  </div>
+</section>
+
+<section id="install" class="wrap">
+  <h2 data-i18n="inst.h">Install</h2>
+  <ol class="steps">
+    <li data-i18n-html="inst.1">Download <code>claimkit-skill-2.0.0-beta.zip</code> from the <a href="https://github.com/thosuperman/claimkit-releases/releases/latest">latest release</a> and check its SHA-256.</li>
+    <li data-i18n="inst.2">Add it to Uliya with the method UGREEN provides for Skills on your device. A UGREEN SkillHub listing will follow after hardware testing.</li>
+    <li data-i18n="inst.3">Ask Uliya: “Prepare an evidence pack for my damaged laptop.” ClaimKit asks for anything it needs.</li>
+  </ol>
+  <p class="small" data-i18n-html="inst.more">Full guide: <a href="https://github.com/thosuperman/claimkit-releases/blob/main/docs/install.md">install</a> · <a href="https://github.com/thosuperman/claimkit-releases/blob/main/skill/claimkit/references/user-guide.md">user guide</a> · <a href="https://github.com/thosuperman/claimkit-releases/blob/main/skill/claimkit/references/user-guide-ja.md">日本語</a> · <a href="https://github.com/thosuperman/claimkit-releases/blob/main/skill/claimkit/references/user-guide-vi.md">Tiếng Việt</a></p>
+</section>
+
+<section id="status" class="band">
+  <div class="wrap">
+    <h2 data-i18n="stat.h">Compatibility status</h2>
+    <table class="status">
+      <thead><tr><th data-i18n="stat.c1">Check</th><th data-i18n="stat.c2">Status</th></tr></thead>
+      <tbody>
+        <tr><td data-i18n="stat.r1">Runs on a real UGREEN NAS with Uliya</td><td><span class="l m" data-i18n="stat.no">Not yet tested</span></td></tr>
+        <tr><td data-i18n="stat.r2">UGREEN SkillHub listing</td><td><span class="l m" data-i18n="stat.pending">After hardware testing</span></td></tr>
+        <tr><td data-i18n="stat.r3">Official Uliya Skill Kit static checker</td><td><span class="l v" data-i18n="stat.pass">Pass · 0 errors, 0 warnings</span></td></tr>
+        <tr><td data-i18n="stat.r4">Every operation exists in capability catalog 2.2.0</td><td><span class="l v" data-i18n="stat.yes">Verified</span></td></tr>
+        <tr><td data-i18n="stat.r5">Automated test suite (structure, safety, rules, data)</td><td><span class="l v" data-i18n="stat.tests">60+ tests pass</span></td></tr>
+      </tbody>
+    </table>
+    <p class="small" data-i18n-html="stat.more">ClaimKit will not be described as compatible with any device until a test on that device succeeds. Own a UGREEN NAS with Uliya? <a href="https://github.com/thosuperman/claimkit-releases/tree/main/tester-kit">Run the 60-minute tester kit</a> with fictional data and <a href="https://github.com/thosuperman/claimkit-releases/issues/new?template=compatibility-report.md">share your result</a>.</p>
+  </div>
+</section>
+
+<section id="faq" class="wrap">
+  <h2 data-i18n="faq.h">FAQ</h2>
+  <details><summary data-i18n="faq.q1">Is ClaimKit made by UGREEN?</summary><p data-i18n="faq.a1">No. ClaimKit is an independent product by HayAIX. It is not affiliated with, endorsed or certified by UGREEN. UGREEN, UGOS and Uliya are trademarks of their owners.</p></details>
+  <details><summary data-i18n="faq.q2">Does it tell me whether my claim will be paid?</summary><p data-i18n="faq.a2">No. It organizes evidence and quotes your documents. Coverage decisions belong to your insurer or warrantor.</p></details>
+  <details><summary data-i18n="faq.q3">Does it upload my documents?</summary><p data-i18n="faq.a3">ClaimKit makes no network calls. Processing happens wherever your Uliya model runs — on the NAS with a local model.</p></details>
+  <details><summary data-i18n="faq.q4">Can it delete or move my files?</summary><p data-i18n="faq.a4">It never deletes. It writes only new reports, new folders with copies and its own registers — each after your yes and your NAS's approval. Only in the exposure check can it move files you select one by one.</p></details>
+  <details><summary data-i18n="faq.q5">How much does it cost?</summary><p data-i18n="faq.a5">The beta is free to use. There are no subscriptions or running costs.</p></details>
+  <details><summary data-i18n="faq.q6">Which languages are supported?</summary><p data-i18n="faq.a6">ClaimKit replies in English, Japanese or Vietnamese, following the language you write in.</p></details>
+</section>
+
+<section class="band">
+  <div class="wrap two">
+    <div>
+      <h2 data-i18n="chg.h">Changelog</h2>
+      <p data-i18n-html="chg.p"><b>2.0.0-beta.1 · 2026-11-29</b> — First public beta: seven workflows, vault registers, fire/flood/theft claims, integrity manifest and verifier, EN/JA/VI, safety rules, tester kit. <a href="https://github.com/thosuperman/claimkit-releases/blob/main/CHANGELOG.md">Full changelog</a></p>
+    </div>
+    <div>
+      <h2 data-i18n="sup.h">Support and feedback</h2>
+      <p data-i18n-html="sup.p">Report a problem or a test result on <a href="https://github.com/thosuperman/claimkit-releases/issues">GitHub Issues</a>. Please never post real personal documents — use the fictional tester kit. Security issues: see <a href="https://github.com/thosuperman/claimkit-releases/blob/main/SECURITY.md">SECURITY.md</a>.</p>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap row">
+    <p data-i18n-html="foot.p">© 2026 <a href="https://hayaix.com">HayAIX</a> · <a href="privacy/">Privacy</a> · <a href="https://github.com/thosuperman/claimkit-releases/blob/main/LICENSE.md">License</a> · Independent product, not affiliated with UGREEN.</p>
+  </div>
+</footer>
+<script src="site.js"></script>
+</body>
+</html>
