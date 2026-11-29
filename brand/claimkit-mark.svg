@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="ClaimKit">
+  <rect x="4" y="4" width="120" height="120" rx="28" fill="#0F4C45"/>
+  <path d="M38 28h38l16 16v44a8 8 0 0 1-8 8H38a8 8 0 0 1-8-8V36a8 8 0 0 1 8-8z" fill="#FAF8F4"/>
+  <path d="M76 28v12a4 4 0 0 0 4 4h12z" fill="#D7E4E1"/>
+  <rect x="40" y="52" width="30" height="6" rx="3" fill="#0F4C45"/>
+  <rect x="40" y="64" width="22" height="6" rx="3" fill="#9DB9B4"/>
+  <rect x="40" y="76" width="26" height="6" rx="3" fill="#9DB9B4"/>
+  <circle cx="86" cy="86" r="22" fill="#AA3728"/>
+  <path d="M76 86.5l7 7 13-14" fill="none" stroke="#FFFAF4" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

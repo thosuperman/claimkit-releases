@@ -1,0 +1,74 @@
+{
+ "Documents/Manuals/Contoso_Warranty.pdf": {
+  "bytes": 81101,
+  "sha256": "f7604cbf4a97424f75d751cc594b168dc43fbadac58f4755b0f510ddccd0ff9b"
+ },
+ "Documents/Receipts/Cityline_Invoice_CD-20931.pdf": {
+  "bytes": 94493,
+  "sha256": "dd72df431375c12f96952627ce10933ffe16ec9c8dd2bd3f73d9fdfda9a2df73"
+ },
+ "Documents/Receipts/Invoice_ContosoBook14.pdf": {
+  "bytes": 100750,
+  "sha256": "a7cf1db82023b75f8918a1fcf40206047d6a9b3c0f71142161f893998b1abd1d"
+ },
+ "Documents/Receipts/Invoice_Internet_2026-10.pdf": {
+  "bytes": 91365,
+  "sha256": "443f6db7940a4654dd7c6f1696eb3453ab908580bec2ff7fe1a102ac41645dd3"
+ },
+ "Documents/Receipts/Receipt_Greenfield_2026-09.pdf": {
+  "bytes": 93902,
+  "sha256": "4ccb4da27ae086d482baaf8d554bc77d6cef7b822769208ee0987a66ca59c274"
+ },
+ "Documents/Warranty/CarePlus_Registration_LCP-551203.pdf": {
+  "bytes": 83154,
+  "sha256": "afab0ae1e1a07370b494fa1952447902fd5c4a0be4554dfb8b692919c96cfa53"
+ },
+ "Downloads/scan_0047.pdf": {
+  "bytes": 94493,
+  "sha256": "dd72df431375c12f96952627ce10933ffe16ec9c8dd2bd3f73d9fdfda9a2df73"
+ },
+ "Photos/IMG_20250315_1022.jpg": {
+  "bytes": 101811,
+  "sha256": "7fb17b29a9fe7d502dd08b4b99a7cd5ca635fd25056e8573ba73d2245c8d00ba"
+ },
+ "Photos/IMG_20250602_1544.jpg": {
+  "bytes": 474204,
+  "sha256": "d7ed0f550be3e9e83d7b2d6fb94e083f76ae579169fd508152efa1c373bf6946"
+ },
+ "Photos/IMG_20261102_1841.jpg": {
+  "bytes": 78512,
+  "sha256": "9d6ffb9277aa8a4ea8e9eb7ae43a665b22867c7e9b4091a5d4151db20664aeb3"
+ },
+ "Photos/IMG_20261102_1903.jpg": {
+  "bytes": 133965,
+  "sha256": "545f3273a1a73d887928d9a30eefbf1f38aedc60b2743fc662ca7570437e5244"
+ },
+ "Photos/IMG_20261106_2117.jpg": {
+  "bytes": 78732,
+  "sha256": "db0d44b98621ba27b2ffdc317df46d4de57b9334529e7dcd20021069590a4776"
+ },
+ "Photos/IMG_20261106_2120.jpg": {
+  "bytes": 99651,
+  "sha256": "ed11334da1bbd2f52598b05e17fcc7fbfbe9cdf85b61a8c37177059e414c447b"
+ },
+ "Photos/IMG_20261107_0812.jpg": {
+  "bytes": 134194,
+  "sha256": "a1bdf763df329aae6a49ff25d607430e48915eac9da8b4a2ae7f96043aaefc0a"
+ },
+ "Photos/IMG_20261107_0813.jpg": {
+  "bytes": 138145,
+  "sha256": "8d1fe1d472e4767f2eaf4cc084bc36c19f28171cb6234a5d2f8baaf742fcf75e"
+ },
+ "Shared/Family/IMG_20260301_0901.jpg": {
+  "bytes": 146773,
+  "sha256": "2bcfcb4755174a2cfb473719d7a4bfe4f0165a6800987de19fe6d91588de6389"
+ },
+ "Shared/Family/passport_copy.pdf": {
+  "bytes": 87136,
+  "sha256": "a7ad88279458e1c7fc691e4e9fc50ae5e709610ac9a64402861bccaf6e115ec7"
+ },
+ "Shared/Family/residence_card_photo.jpg": {
+  "bytes": 86832,
+  "sha256": "1f59dc812e9aa16ad006cfd04dbe1a9caeceb0425411a79cf57c115fa6a26cee"
+ }
+}
